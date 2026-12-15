@@ -13,7 +13,7 @@ import ProductAdd from "./components/pages/Products/ProductAdd"
 import ProductAll from "./components/pages/Products/ProductAll"
 import ProductBrand from "./components/pages/Products/ProductBrand"
 
-import ProductCategory from "./components/pages/Products/productCategory"
+import ProductCategory from "./components/pages/Products/ProductCategory"
 import General from "./components/pages/Setting/General"
 import Media from "./components/pages/Setting/Media"
 import AddUsers from "./components/pages/Users/AddUsers"
