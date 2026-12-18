@@ -44,7 +44,7 @@ const RevenueDashboard = () => {
 
   return (
     <div className="w-full  ">
-      <Card className="w-full max-w-6xl mx-auto">
+      <Card className="min-w-full">
         <CardHeader>
           <div className="flex items-center justify-between">
             <CardTitle className="text-2xl font-bold">Revenue</CardTitle>
@@ -74,7 +74,7 @@ const RevenueDashboard = () => {
         </CardHeader>
 
         <CardContent>
-          <ResponsiveContainer width="100%" height={400}>
+          <ResponsiveContainer width="100%" height={400} className='bg-gray-100'>
             <AreaChart data={data} margin={{ top: 10, right: 30, left: 0, bottom: 0 }}>
               <defs>
                 <linearGradient id="colorWebsite" x1="0" y1="0" x2="0" y2="1">
@@ -135,6 +135,7 @@ const RevenueDashboard = () => {
                 fill="url(#colorStore)" 
               />
             </AreaChart>
+
           </ResponsiveContainer>
         </CardContent>
       </Card>

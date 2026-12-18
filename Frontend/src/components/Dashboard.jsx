@@ -122,9 +122,9 @@ const Dashboard = () => {
         </div>
  
  {/* tables */}
-        <div className='flex gap-2 items-start justify-between '>
+        <div className='grid grid-cols-1 md:grid-cols-2 gap-2  '>
           {/* top selles */}
-        <div className=" w-full lg:w-1/2 h-[400px]">
+        <div className=" w-full h-[400px]">
           <Card className='h-full'>
            <CardHeader>
             <CardTitle>Top selling product</CardTitle>
@@ -167,7 +167,7 @@ const Dashboard = () => {
           </Card>
           </div>
           {/* top orders */}
-          <div className=" w-full lg:w-1/2 h-[400px]">
+          <div className=" w-full  h-[400px]">
           <Card className='h-full'>
            <CardHeader>
             <CardTitle>Top Orders</CardTitle>

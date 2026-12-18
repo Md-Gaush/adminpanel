@@ -13,7 +13,7 @@ const Layout = () => {
     </div>
 
     {/* Main */}
-    <div className="flex flex-col flex-1">
+    <div className="flex flex-col w-full">
 
       {/* Header */}
       <div className="h-16 border-b bg-white sticky top-0 z-10">
@@ -21,7 +21,7 @@ const Layout = () => {
       </div>
 
       {/* Content */}
-      <div className="flex-1 min-w-0 overflow-y-auto bg-gray-100 p-6 relative"> 
+      <div className="flex-1 min-w-0 overflow-y-auto  p-6 bg-gray-100 relative"> 
         <Outlet />
       </div>
 

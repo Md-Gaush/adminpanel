@@ -58,38 +58,8 @@ const ProductOverview = () => {
                 
              </div>
               </CardContent>
-              {/* <CardFooter className="w-full flex justify-center border-t pt-4">
-  <Pagination>
-    <PaginationContent>
-      <PaginationItem>
-        <PaginationPrevious href="#" />
-      </PaginationItem>
-
-      <PaginationItem>
-        <PaginationLink href="#">1</PaginationLink>
-      </PaginationItem>
-
-      <PaginationItem>
-        <PaginationLink href="#" isActive>
-          2
-        </PaginationLink>
-      </PaginationItem>
-
-      <PaginationItem>
-        <PaginationLink href="#">3</PaginationLink>
-      </PaginationItem>
-
-      <PaginationItem>
-        <PaginationEllipsis />
-      </PaginationItem>
-
-      <PaginationItem>
-        <PaginationNext href="#" />
-      </PaginationItem>
-    </PaginationContent>
-  </Pagination>
-</CardFooter> */}
-          <h1>Pagination</h1>
+              
+         
           </Card>
     </div>
     </>
